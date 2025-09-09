@@ -1,0 +1,624 @@
+[2025-09-02T17:12:16.182+0000] {processor.py:157} INFO - Started process (PID=3214) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:12:16.191+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:12:16.199+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:12:16.199+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:12:16.466+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:12:16.621+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:12:16.621+0000] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:sparking_flow' as access control is unset.
+[2025-09-02T17:12:16.622+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:12:16.622+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:12:16.638+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:12:16.638+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:12:16.679+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.501 seconds
+[2025-09-02T17:12:46.820+0000] {processor.py:157} INFO - Started process (PID=3344) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:12:46.821+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:12:46.822+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:12:46.821+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:12:46.842+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:12:46.869+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:12:46.869+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:12:46.884+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:12:46.883+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:12:46.932+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.116 seconds
+[2025-09-02T17:13:17.900+0000] {processor.py:157} INFO - Started process (PID=3349) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:13:17.901+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:13:17.901+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:13:17.901+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:13:17.922+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:13:17.946+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:13:17.946+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:13:17.965+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:13:17.964+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:13:17.982+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.085 seconds
+[2025-09-02T17:13:48.341+0000] {processor.py:157} INFO - Started process (PID=3404) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:13:48.343+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:13:48.345+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:13:48.344+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:13:48.394+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:13:48.484+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:13:48.483+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:13:48.547+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:13:48.547+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:13:48.636+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.302 seconds
+[2025-09-02T17:14:18.991+0000] {processor.py:157} INFO - Started process (PID=3409) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:14:18.993+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:14:18.995+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:14:18.994+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:14:19.038+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:14:19.080+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:14:19.079+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:14:19.119+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:14:19.119+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:14:19.150+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.166 seconds
+[2025-09-02T17:14:49.433+0000] {processor.py:157} INFO - Started process (PID=3414) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:14:49.436+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:14:49.438+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:14:49.437+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:14:49.508+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:14:49.595+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:14:49.595+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:14:49.654+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:14:49.653+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:14:49.741+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.317 seconds
+[2025-09-02T17:15:19.879+0000] {processor.py:157} INFO - Started process (PID=3419) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:15:19.881+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:15:19.883+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:15:19.883+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:15:19.954+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:15:20.047+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:15:20.046+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:15:20.110+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:15:20.110+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:15:20.198+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.329 seconds
+[2025-09-02T17:15:50.529+0000] {processor.py:157} INFO - Started process (PID=3424) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:15:50.532+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:15:50.535+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:15:50.534+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:15:50.580+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:15:50.618+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:15:50.618+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:15:50.640+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:15:50.640+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:15:50.663+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.145 seconds
+[2025-09-02T17:16:20.902+0000] {processor.py:157} INFO - Started process (PID=3429) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:16:20.905+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:16:20.906+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:16:20.906+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:16:20.955+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:16:21.021+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:16:21.021+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:16:21.056+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:16:21.056+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:16:21.085+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.192 seconds
+[2025-09-02T17:16:51.316+0000] {processor.py:157} INFO - Started process (PID=3434) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:16:51.318+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:16:51.321+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:16:51.320+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:16:51.384+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:16:51.472+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:16:51.471+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:16:51.539+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:16:51.538+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:16:51.635+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.326 seconds
+[2025-09-02T17:17:22.039+0000] {processor.py:157} INFO - Started process (PID=3439) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:17:22.041+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:17:22.045+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:17:22.044+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:17:22.112+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:17:22.184+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:17:22.183+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:17:22.234+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:17:22.234+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:17:22.320+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.292 seconds
+[2025-09-02T17:17:52.479+0000] {processor.py:157} INFO - Started process (PID=3444) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:17:52.482+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:17:52.485+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:17:52.484+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:17:52.561+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:17:52.645+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:17:52.644+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:17:52.688+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:17:52.688+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:17:52.764+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.296 seconds
+[2025-09-02T17:18:23.188+0000] {processor.py:157} INFO - Started process (PID=3449) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:18:23.191+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:18:23.193+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:18:23.192+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:18:23.241+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:18:23.308+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:18:23.307+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:18:23.372+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:18:23.372+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:18:23.402+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.221 seconds
+[2025-09-02T17:18:53.580+0000] {processor.py:157} INFO - Started process (PID=3454) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:18:53.583+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:18:53.587+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:18:53.586+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:18:53.668+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:18:53.759+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:18:53.758+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:18:53.817+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:18:53.816+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:18:53.869+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.300 seconds
+[2025-09-02T17:19:24.065+0000] {processor.py:157} INFO - Started process (PID=3459) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:19:24.068+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:19:24.071+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:19:24.070+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:19:24.145+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:19:24.238+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:19:24.237+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:19:24.301+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:19:24.301+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:19:24.396+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.343 seconds
+[2025-09-02T17:19:54.626+0000] {processor.py:157} INFO - Started process (PID=3464) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:19:54.629+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:19:54.631+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:19:54.631+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:19:54.704+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:19:54.802+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:19:54.802+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:19:54.851+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:19:54.850+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:19:54.929+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.313 seconds
+[2025-09-02T17:20:25.217+0000] {processor.py:157} INFO - Started process (PID=3469) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:20:25.220+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:20:25.221+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:20:25.221+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:20:25.270+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:20:25.341+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:20:25.341+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:20:25.396+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:20:25.395+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:20:25.459+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.250 seconds
+[2025-09-02T17:20:55.797+0000] {processor.py:157} INFO - Started process (PID=3474) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:20:55.799+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:20:55.800+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:20:55.799+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:20:55.828+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:20:55.883+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:20:55.883+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:20:55.903+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:20:55.903+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:20:55.928+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.136 seconds
+[2025-09-02T17:21:26.602+0000] {processor.py:157} INFO - Started process (PID=3479) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:21:26.604+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:21:26.607+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:21:26.605+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:21:26.652+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:21:26.717+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:21:26.717+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:21:26.749+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:21:26.749+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:21:26.809+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.215 seconds
+[2025-09-02T17:21:56.953+0000] {processor.py:157} INFO - Started process (PID=3484) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:21:56.955+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:21:56.958+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:21:56.957+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:21:56.996+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:21:57.057+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:21:57.057+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:21:57.089+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:21:57.088+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:21:57.158+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.212 seconds
+[2025-09-02T17:22:27.295+0000] {processor.py:157} INFO - Started process (PID=3489) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:22:27.296+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:22:27.297+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:22:27.297+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:22:27.326+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:22:27.369+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:22:27.368+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:22:27.393+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:22:27.393+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:22:27.454+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.169 seconds
+[2025-09-02T17:22:57.844+0000] {processor.py:157} INFO - Started process (PID=3494) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:22:57.847+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:22:57.850+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:22:57.848+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:22:57.929+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:22:58.015+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:22:58.014+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:22:58.078+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:22:58.077+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:22:58.112+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.278 seconds
+[2025-09-02T17:23:28.334+0000] {processor.py:157} INFO - Started process (PID=3499) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:23:28.336+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:23:28.339+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:23:28.338+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:23:28.389+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:23:28.437+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:23:28.437+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:23:28.467+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:23:28.467+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:23:28.528+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.204 seconds
+[2025-09-02T17:23:58.733+0000] {processor.py:157} INFO - Started process (PID=3504) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:23:58.736+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:23:58.738+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:23:58.737+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:23:58.805+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:23:58.873+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:23:58.873+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:23:58.913+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:23:58.912+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:23:58.991+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.268 seconds
+[2025-09-02T17:24:29.342+0000] {processor.py:157} INFO - Started process (PID=3509) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:24:29.345+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:24:29.347+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:24:29.346+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:24:29.426+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:24:29.509+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:24:29.508+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:24:29.571+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:24:29.570+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:24:29.673+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.344 seconds
+[2025-09-02T17:24:59.831+0000] {processor.py:157} INFO - Started process (PID=3514) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:24:59.835+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:24:59.839+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:24:59.837+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:24:59.915+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:25:00.049+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:25:00.049+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:25:00.084+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:25:00.083+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:25:00.156+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.337 seconds
+[2025-09-02T17:25:30.510+0000] {processor.py:157} INFO - Started process (PID=3519) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:25:30.513+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:25:30.516+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:25:30.515+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:25:30.584+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:25:30.691+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:25:30.690+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:25:30.750+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:25:30.750+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:25:30.844+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.344 seconds
+[2025-09-02T17:26:01.024+0000] {processor.py:157} INFO - Started process (PID=3524) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:26:01.026+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:26:01.027+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:26:01.027+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:26:01.075+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:26:01.141+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:26:01.140+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:26:01.170+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:26:01.170+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:26:01.211+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.195 seconds
+[2025-09-02T17:26:31.413+0000] {processor.py:157} INFO - Started process (PID=3529) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:26:31.416+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:26:31.417+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:26:31.417+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:26:31.465+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:26:31.544+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:26:31.544+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:26:31.586+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:26:31.586+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:26:31.675+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.269 seconds
+[2025-09-02T17:27:01.998+0000] {processor.py:157} INFO - Started process (PID=3534) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:27:02.002+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:27:02.005+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:27:02.004+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:27:02.069+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:27:02.143+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:27:02.142+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:27:02.200+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:27:02.200+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:27:02.287+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.302 seconds
+[2025-09-02T17:27:32.828+0000] {processor.py:157} INFO - Started process (PID=3539) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:27:32.830+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:27:32.832+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:27:32.832+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:27:32.866+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:27:32.915+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:27:32.915+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:27:32.947+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:27:32.947+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:27:33.004+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.182 seconds
+[2025-09-02T17:28:03.726+0000] {processor.py:157} INFO - Started process (PID=3544) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:28:03.729+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:28:03.731+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:28:03.731+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:28:03.802+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:28:03.867+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:28:03.867+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:28:03.929+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:28:03.929+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:28:04.017+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.306 seconds
+[2025-09-02T17:28:34.440+0000] {processor.py:157} INFO - Started process (PID=3549) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:28:34.445+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:28:34.448+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:28:34.447+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:28:34.517+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:28:34.581+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:28:34.581+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:28:34.618+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:28:34.616+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:28:34.693+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.264 seconds
+[2025-09-02T17:29:04.992+0000] {processor.py:157} INFO - Started process (PID=3554) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:29:04.995+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:29:04.998+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:29:04.997+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:29:05.069+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:29:05.154+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:29:05.153+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:29:05.209+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:29:05.209+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:29:05.278+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.300 seconds
+[2025-09-02T17:29:35.503+0000] {processor.py:157} INFO - Started process (PID=3559) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:29:35.505+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:29:35.507+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:29:35.506+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:29:35.566+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:29:35.624+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:29:35.624+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:29:35.654+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:29:35.653+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:29:35.733+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.239 seconds
+[2025-09-02T17:30:06.115+0000] {processor.py:157} INFO - Started process (PID=3564) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:30:06.117+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:30:06.119+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:30:06.119+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:30:06.179+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:30:06.247+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:30:06.245+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:30:06.278+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:30:06.277+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:30:06.344+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.238 seconds
+[2025-09-02T17:30:36.592+0000] {processor.py:157} INFO - Started process (PID=3569) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:30:36.594+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:30:36.596+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:30:36.595+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:30:36.670+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:30:36.754+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:30:36.754+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:30:36.785+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:30:36.784+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:30:36.862+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.278 seconds
+[2025-09-02T17:31:07.073+0000] {processor.py:157} INFO - Started process (PID=3574) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:31:07.076+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:31:07.078+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:31:07.077+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:31:07.155+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:31:07.248+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:31:07.247+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:31:07.293+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:31:07.293+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:31:07.374+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.315 seconds
+[2025-09-02T17:31:37.811+0000] {processor.py:157} INFO - Started process (PID=3579) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:31:37.813+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:31:37.815+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:31:37.814+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:31:37.869+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:31:37.963+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:31:37.962+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:31:37.993+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:31:37.992+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:31:38.038+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.235 seconds
+[2025-09-02T17:32:08.283+0000] {processor.py:157} INFO - Started process (PID=3584) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:32:08.285+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:32:08.286+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:32:08.286+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:32:08.321+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:32:08.367+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:32:08.367+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:32:08.396+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:32:08.396+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:32:08.464+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.186 seconds
+[2025-09-02T17:32:39.008+0000] {processor.py:157} INFO - Started process (PID=3589) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:32:39.011+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:32:39.015+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:32:39.013+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:32:39.111+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:32:39.212+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:32:39.211+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:32:39.262+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:32:39.262+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:32:39.310+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.321 seconds
+[2025-09-02T17:33:09.710+0000] {processor.py:157} INFO - Started process (PID=3594) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:33:09.712+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:33:09.714+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:33:09.713+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:33:09.757+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:33:09.820+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:33:09.819+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:33:09.860+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:33:09.859+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:33:09.912+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.208 seconds
+[2025-09-02T17:33:40.117+0000] {processor.py:157} INFO - Started process (PID=3599) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:33:40.118+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:33:40.120+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:33:40.119+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:33:40.152+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:33:40.189+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:33:40.189+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:33:40.211+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:33:40.211+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:33:40.270+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.158 seconds
+[2025-09-02T17:34:10.438+0000] {processor.py:157} INFO - Started process (PID=3604) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:34:10.441+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:34:10.442+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:34:10.442+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:34:10.488+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:34:10.552+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:34:10.551+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:34:10.592+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:34:10.592+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:34:10.624+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.193 seconds
+[2025-09-02T17:34:40.971+0000] {processor.py:157} INFO - Started process (PID=3609) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:34:40.974+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:34:40.976+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:34:40.975+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:34:41.051+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:34:41.145+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:34:41.144+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:34:41.200+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:34:41.200+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:34:41.286+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.325 seconds
+[2025-09-02T17:35:11.801+0000] {processor.py:157} INFO - Started process (PID=3614) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:35:11.804+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:35:11.806+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:35:11.805+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:35:11.853+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:35:11.900+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:35:11.900+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:35:11.929+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:35:11.929+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:35:11.990+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.196 seconds
+[2025-09-02T17:35:42.642+0000] {processor.py:157} INFO - Started process (PID=3619) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:35:42.645+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:35:42.647+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:35:42.647+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:35:42.717+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:35:42.800+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:35:42.800+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:35:42.845+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:35:42.844+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:35:42.917+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.285 seconds
+[2025-09-02T17:36:13.409+0000] {processor.py:157} INFO - Started process (PID=3624) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:36:13.411+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:36:13.412+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:36:13.412+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:36:13.449+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:36:13.483+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:36:13.482+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:36:13.507+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:36:13.506+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:36:13.532+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.127 seconds
+[2025-09-02T17:36:43.735+0000] {processor.py:157} INFO - Started process (PID=3629) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:36:43.739+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:36:43.742+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:36:43.741+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:36:43.804+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:36:43.889+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:36:43.888+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:36:43.936+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:36:43.936+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:36:43.995+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.271 seconds
+[2025-09-02T17:37:14.305+0000] {processor.py:157} INFO - Started process (PID=3634) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:37:14.307+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:37:14.312+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:37:14.308+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:37:14.357+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:37:14.421+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:37:14.421+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:37:14.466+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:37:14.466+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:37:14.507+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.210 seconds
+[2025-09-02T17:37:44.796+0000] {processor.py:157} INFO - Started process (PID=3639) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:37:44.798+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:37:44.800+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:37:44.800+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:37:44.841+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:37:44.904+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:37:44.904+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:37:44.937+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:37:44.937+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:37:45.003+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.215 seconds
+[2025-09-02T17:38:15.235+0000] {processor.py:157} INFO - Started process (PID=3644) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:38:15.237+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:38:15.240+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:38:15.239+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:38:15.301+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:38:15.391+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:38:15.390+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:38:15.437+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:38:15.437+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:38:15.513+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.288 seconds
+[2025-09-02T17:38:45.845+0000] {processor.py:157} INFO - Started process (PID=3649) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:38:45.847+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:38:45.848+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:38:45.847+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:38:45.879+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:38:45.948+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:38:45.947+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:38:45.982+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:38:45.982+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:38:46.042+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.202 seconds
+[2025-09-02T17:39:16.470+0000] {processor.py:157} INFO - Started process (PID=3654) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:39:16.471+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:39:16.472+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:39:16.472+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:39:16.503+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:39:16.549+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:39:16.549+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:39:16.582+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:39:16.582+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:39:16.615+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.148 seconds
+[2025-09-02T17:46:41.580+0000] {processor.py:157} INFO - Started process (PID=3659) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:46:41.581+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:46:41.583+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:46:41.582+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:46:41.606+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:46:41.649+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:46:41.649+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:46:41.695+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:46:41.695+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:46:41.763+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.189 seconds
+[2025-09-02T17:47:12.142+0000] {processor.py:157} INFO - Started process (PID=3666) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:47:12.145+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:47:12.147+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:47:12.146+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:47:12.193+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:47:12.228+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:47:12.228+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:47:12.254+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:47:12.254+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:47:12.278+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.147 seconds
+[2025-09-02T17:47:42.515+0000] {processor.py:157} INFO - Started process (PID=3671) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:47:42.518+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:47:42.520+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:47:42.519+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:47:42.583+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:47:42.656+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:47:42.656+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:47:42.689+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:47:42.689+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:47:42.762+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.256 seconds
+[2025-09-02T17:48:13.007+0000] {processor.py:157} INFO - Started process (PID=3676) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:48:13.009+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:48:13.010+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:48:13.009+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:48:13.041+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:48:13.082+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:48:13.082+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:48:13.111+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:48:13.111+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:48:13.140+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.140 seconds
+[2025-09-02T17:48:43.491+0000] {processor.py:157} INFO - Started process (PID=3681) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:48:43.494+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:48:43.497+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:48:43.495+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:48:43.562+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:48:43.626+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:48:43.626+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:48:43.656+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:48:43.656+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:48:43.685+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.207 seconds
+[2025-09-02T17:49:13.931+0000] {processor.py:157} INFO - Started process (PID=3686) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:49:13.932+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:49:13.934+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:49:13.933+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:49:13.964+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:49:14.004+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:49:14.003+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:49:14.032+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:49:14.031+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:49:14.057+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.132 seconds
+[2025-09-02T17:49:44.375+0000] {processor.py:157} INFO - Started process (PID=3691) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:49:44.377+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:49:44.378+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:49:44.378+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:49:44.427+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:49:44.479+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:49:44.479+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:49:44.515+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:49:44.514+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:49:44.594+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.227 seconds
+[2025-09-02T17:50:14.744+0000] {processor.py:157} INFO - Started process (PID=3696) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:50:14.746+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:50:14.747+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:50:14.747+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:50:14.789+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:50:14.834+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:50:14.834+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:50:14.861+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:50:14.861+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:50:14.881+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.145 seconds
+[2025-09-02T17:50:45.045+0000] {processor.py:157} INFO - Started process (PID=3701) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:50:45.048+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:50:45.049+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:50:45.049+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:50:45.097+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:50:45.179+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:50:45.179+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:50:45.222+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:50:45.222+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:50:45.304+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.267 seconds
+[2025-09-02T17:51:15.535+0000] {processor.py:157} INFO - Started process (PID=3706) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:51:15.536+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:51:15.537+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:51:15.537+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:51:15.570+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:51:15.614+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:51:15.613+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:51:15.635+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:51:15.635+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:51:15.706+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.177 seconds
+[2025-09-02T17:51:46.153+0000] {processor.py:157} INFO - Started process (PID=3711) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:51:46.154+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:51:46.156+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:51:46.155+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:51:46.208+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:51:46.275+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:51:46.275+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:51:46.309+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:51:46.309+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:51:46.378+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.230 seconds
+[2025-09-02T17:52:16.498+0000] {processor.py:157} INFO - Started process (PID=3716) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:52:16.499+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T17:52:16.499+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:52:16.499+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:52:16.516+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T17:52:16.537+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:52:16.537+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T17:52:16.550+0000] {logging_mixin.py:151} INFO - [2025-09-02T17:52:16.550+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T17:52:16.574+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.079 seconds
+[2025-09-02T18:06:45.394+0000] {processor.py:157} INFO - Started process (PID=3721) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:06:45.395+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:06:45.396+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:06:45.396+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:06:45.449+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:06:45.524+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:06:45.524+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:06:45.588+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:06:45.588+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:06:45.670+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.281 seconds
+[2025-09-02T18:07:16.005+0000] {processor.py:157} INFO - Started process (PID=3728) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:07:16.007+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:07:16.009+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:07:16.008+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:07:16.055+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:07:16.095+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:07:16.095+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:07:16.114+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:07:16.114+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:07:16.141+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.142 seconds
+[2025-09-02T18:07:46.450+0000] {processor.py:157} INFO - Started process (PID=3733) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:07:46.453+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:07:46.455+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:07:46.454+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:07:46.511+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:07:46.597+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:07:46.597+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:07:46.635+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:07:46.635+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:07:46.707+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.266 seconds
+[2025-09-02T18:08:16.937+0000] {processor.py:157} INFO - Started process (PID=3738) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:08:16.939+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:08:16.941+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:08:16.940+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:08:17.008+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:08:17.078+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:08:17.077+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:08:17.114+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:08:17.113+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:08:17.195+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.267 seconds
+[2025-09-02T18:08:47.534+0000] {processor.py:157} INFO - Started process (PID=3743) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:08:47.539+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:08:47.541+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:08:47.540+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:08:47.618+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:08:47.713+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:08:47.713+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:08:47.756+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:08:47.755+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:08:47.840+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.317 seconds
+[2025-09-02T18:09:18.210+0000] {processor.py:157} INFO - Started process (PID=3748) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:09:18.212+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:09:18.214+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:09:18.213+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:09:18.261+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:09:18.307+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:09:18.307+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:09:18.332+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:09:18.332+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:09:18.400+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.196 seconds
+[2025-09-02T18:09:48.640+0000] {processor.py:157} INFO - Started process (PID=3753) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:09:48.643+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:09:48.646+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:09:48.644+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:09:48.713+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:09:48.768+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:09:48.768+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:09:48.820+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:09:48.820+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:09:48.901+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.272 seconds
+[2025-09-02T18:10:19.196+0000] {processor.py:157} INFO - Started process (PID=3758) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:10:19.199+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:10:19.201+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:10:19.200+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:10:19.266+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:10:19.326+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:10:19.325+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:10:19.364+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:10:19.363+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:10:19.397+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.211 seconds
+[2025-09-02T18:10:49.714+0000] {processor.py:157} INFO - Started process (PID=3763) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:10:49.716+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:10:49.719+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:10:49.718+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:10:49.788+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:10:49.845+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:10:49.845+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:10:49.884+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:10:49.883+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:10:49.917+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.214 seconds
+[2025-09-02T18:11:20.586+0000] {processor.py:157} INFO - Started process (PID=3768) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:11:20.589+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:11:20.591+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:11:20.590+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:11:20.682+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:11:20.748+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:11:20.747+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:11:20.779+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:11:20.779+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:11:20.817+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.244 seconds
+[2025-09-02T18:11:51.229+0000] {processor.py:157} INFO - Started process (PID=3773) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:11:51.231+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:11:51.232+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:11:51.232+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:11:51.267+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:11:51.307+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:11:51.307+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:11:51.334+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:11:51.334+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:11:51.401+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.179 seconds
+[2025-09-02T18:12:21.723+0000] {processor.py:157} INFO - Started process (PID=3778) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:12:21.725+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:12:21.727+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:12:21.727+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:12:21.774+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:12:21.856+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:12:21.855+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:12:21.898+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:12:21.898+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:12:21.933+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.218 seconds
+[2025-09-02T18:12:52.268+0000] {processor.py:157} INFO - Started process (PID=3783) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:12:52.271+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:12:52.278+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:12:52.272+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:12:52.341+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:12:52.838+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:12:52.838+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:12:52.892+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:12:52.892+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:12:52.949+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.284 seconds
+[2025-09-02T18:13:23.561+0000] {processor.py:157} INFO - Started process (PID=3788) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:13:23.563+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:13:23.564+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:13:23.564+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:13:23.625+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:13:23.687+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:13:23.687+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:13:23.726+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:13:23.726+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:13:23.766+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.213 seconds
+[2025-09-02T18:13:54.845+0000] {processor.py:157} INFO - Started process (PID=3793) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:13:54.848+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:13:54.850+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:13:54.849+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:13:54.917+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:13:54.997+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:13:54.996+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:13:55.054+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:13:55.054+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:13:55.143+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.307 seconds
+[2025-09-02T18:14:25.616+0000] {processor.py:157} INFO - Started process (PID=3798) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:14:25.618+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:14:25.620+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:14:25.620+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:14:25.690+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:14:25.758+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:14:25.757+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:14:25.802+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:14:25.801+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:14:25.890+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.288 seconds
+[2025-09-02T18:14:56.052+0000] {processor.py:157} INFO - Started process (PID=3803) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:14:56.054+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:14:56.056+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:14:56.056+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:14:56.111+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:14:56.203+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:14:56.202+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:14:56.256+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:14:56.256+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:14:56.302+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.266 seconds
+[2025-09-02T18:15:26.723+0000] {processor.py:157} INFO - Started process (PID=3808) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:15:26.725+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:15:26.726+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:15:26.726+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:15:26.775+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:15:26.843+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:15:26.843+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:15:26.888+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:15:26.887+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:15:26.974+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.260 seconds
+[2025-09-02T18:15:57.380+0000] {processor.py:157} INFO - Started process (PID=3813) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:15:57.383+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:15:57.386+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:15:57.385+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:15:57.458+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:15:57.522+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:15:57.522+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:15:57.562+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:15:57.562+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:15:57.595+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.229 seconds
+[2025-09-02T18:16:27.785+0000] {processor.py:157} INFO - Started process (PID=3818) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:16:27.790+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:16:27.791+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:16:27.791+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:16:27.840+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:16:27.908+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:16:27.907+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:16:27.960+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:16:27.959+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:16:28.046+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.269 seconds
+[2025-09-02T18:16:58.944+0000] {processor.py:157} INFO - Started process (PID=3823) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:16:58.945+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:16:58.946+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:16:58.946+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:16:58.977+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:16:59.020+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:16:59.020+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:16:59.048+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:16:59.048+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:16:59.075+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.136 seconds
+[2025-09-02T18:17:29.253+0000] {processor.py:157} INFO - Started process (PID=3828) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:17:29.256+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:17:29.259+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:17:29.258+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:17:29.331+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:17:29.429+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:17:29.429+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:17:29.471+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:17:29.471+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:17:29.560+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.317 seconds
+[2025-09-02T18:17:59.698+0000] {processor.py:157} INFO - Started process (PID=3833) to work on /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:17:59.701+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/spark_airflow.py for tasks to queue
+[2025-09-02T18:17:59.703+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:17:59.703+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:17:59.774+0000] {processor.py:839} INFO - DAG(s) dict_keys(['sparking_flow']) retrieved from /opt/airflow/dags/spark_airflow.py
+[2025-09-02T18:17:59.864+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:17:59.864+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2025-09-02T18:17:59.919+0000] {logging_mixin.py:151} INFO - [2025-09-02T18:17:59.919+0000] {dag.py:3696} INFO - Setting next_dagrun for sparking_flow to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-02T18:17:59.968+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/spark_airflow.py took 0.281 seconds

@@ -1,0 +1,14 @@
+[2025-09-03T12:13:32.728+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: sparking_flow.start manual__2025-09-03T12:13:31.842235+00:00 [queued]>
+[2025-09-03T12:13:32.732+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: sparking_flow.start manual__2025-09-03T12:13:31.842235+00:00 [queued]>
+[2025-09-03T12:13:32.732+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-09-03T12:13:32.740+0000] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): start> on 2025-09-03 12:13:31.842235+00:00
+[2025-09-03T12:13:32.744+0000] {standard_task_runner.py:57} INFO - Started process 416 to run task
+[2025-09-03T12:13:32.747+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'sparking_flow', 'start', 'manual__2025-09-03T12:13:31.842235+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/spark_***.py', '--cfg-path', '/tmp/tmpgbf0wjfo']
+[2025-09-03T12:13:32.750+0000] {standard_task_runner.py:85} INFO - Job 8: Subtask start
+[2025-09-03T12:13:32.796+0000] {task_command.py:415} INFO - Running <TaskInstance: sparking_flow.start manual__2025-09-03T12:13:31.842235+00:00 [running]> on host c1ded8ec6bf5
+[2025-09-03T12:13:32.848+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Myself' AIRFLOW_CTX_DAG_ID='sparking_flow' AIRFLOW_CTX_TASK_ID='start' AIRFLOW_CTX_EXECUTION_DATE='2025-09-03T12:13:31.842235+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-03T12:13:31.842235+00:00'
+[2025-09-03T12:13:32.850+0000] {logging_mixin.py:151} INFO - jobs started
+[2025-09-03T12:13:32.850+0000] {python.py:194} INFO - Done. Returned value was: None
+[2025-09-03T12:13:32.856+0000] {taskinstance.py:1398} INFO - Marking task as SUCCESS. dag_id=sparking_flow, task_id=start, execution_date=20250903T121331, start_date=20250903T121332, end_date=20250903T121332
+[2025-09-03T12:13:32.880+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2025-09-03T12:13:32.897+0000] {taskinstance.py:2776} INFO - 1 downstream tasks scheduled from follow-on schedule check

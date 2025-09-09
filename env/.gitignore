@@ -1,0 +1,21 @@
+cat > .gitignore <<'EOF'
+# Ignore tout le contenu de env (venv, bins, etc.)
+env/**
+
+# SAUF ces répertoires de code que l'on veut versionner
+!env/dags/
+!env/dags/**
+!env/jobs/
+!env/jobs/**
+
+# Logs & artefacts
+env/logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+pyvenv.cfg
+.DS_Store
+.vscode/
+.idea/
+EOF

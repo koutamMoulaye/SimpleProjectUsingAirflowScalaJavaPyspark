@@ -1,0 +1,127 @@
+[2025-09-09T20:15:09.842+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-08T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-09T20:15:09.842+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-08T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-08T00:00:00+00:00/task_id=python_job'
+[2025-09-09T20:15:09.862+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-08T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-09T20:15:09.863+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-08T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-08T00:00:00+00:00/task_id=python_job'
+[2025-09-09T20:15:09.882+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: sparking_flow.python_job scheduled__2025-09-08T00:00:00+00:00 [queued]>
+[2025-09-09T20:15:09.885+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: sparking_flow.python_job scheduled__2025-09-08T00:00:00+00:00 [queued]>
+[2025-09-09T20:15:09.886+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-09-09T20:15:09.895+0000] {taskinstance.py:1380} INFO - Executing <Task(SparkSubmitOperator): python_job> on 2025-09-08 00:00:00+00:00
+[2025-09-09T20:15:09.900+0000] {standard_task_runner.py:57} INFO - Started process 186 to run task
+[2025-09-09T20:15:09.903+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'sparking_flow', 'python_job', 'scheduled__2025-09-08T00:00:00+00:00', '--job-id', '33', '--raw', '--subdir', 'DAGS_FOLDER/spark_***.py', '--cfg-path', '/tmp/tmp3l29o6_r']
+[2025-09-09T20:15:09.907+0000] {standard_task_runner.py:85} INFO - Job 33: Subtask python_job
+[2025-09-09T20:15:09.951+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-08T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-09T20:15:09.952+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-08T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-08T00:00:00+00:00/task_id=python_job'
+[2025-09-09T20:15:09.953+0000] {task_command.py:415} INFO - Running <TaskInstance: sparking_flow.python_job scheduled__2025-09-08T00:00:00+00:00 [running]> on host 3c699617db6f
+[2025-09-09T20:15:10.009+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Myself' AIRFLOW_CTX_DAG_ID='sparking_flow' AIRFLOW_CTX_TASK_ID='python_job' AIRFLOW_CTX_EXECUTION_DATE='2025-09-08T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-08T00:00:00+00:00'
+[2025-09-09T20:15:10.016+0000] {base.py:73} INFO - Using connection ID 'spark-conn' for task execution.
+[2025-09-09T20:15:10.017+0000] {spark_submit.py:340} INFO - Spark-Submit cmd: spark-submit --master spark://spark-master:7077 --name arrow-spark /opt/***/jobs/python/wordcountjob.py
+[2025-09-09T20:15:10.074+0000] {spark_submit.py:491} INFO - /home/***/.local/lib/python3.11/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+[2025-09-09T20:15:12.383+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SparkContext: Running Spark version 3.4.1
+[2025-09-09T20:15:12.419+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2025-09-09T20:15:12.460+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO ResourceUtils: ==============================================================
+[2025-09-09T20:15:12.460+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO ResourceUtils: No custom resources configured for spark.driver.
+[2025-09-09T20:15:12.461+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO ResourceUtils: ==============================================================
+[2025-09-09T20:15:12.461+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SparkContext: Submitted application: PythonWordCount
+[2025-09-09T20:15:12.471+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+[2025-09-09T20:15:12.475+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO ResourceProfile: Limiting resource is cpu
+[2025-09-09T20:15:12.475+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO ResourceProfileManager: Added ResourceProfile id: 0
+[2025-09-09T20:15:12.505+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SecurityManager: Changing view acls to: ***
+[2025-09-09T20:15:12.505+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SecurityManager: Changing modify acls to: ***
+[2025-09-09T20:15:12.506+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SecurityManager: Changing view acls groups to:
+[2025-09-09T20:15:12.506+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SecurityManager: Changing modify acls groups to:
+[2025-09-09T20:15:12.506+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ***; groups with view permissions: EMPTY; users with modify permissions: ***; groups with modify permissions: EMPTY
+[2025-09-09T20:15:12.652+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO Utils: Successfully started service 'sparkDriver' on port 40687.
+[2025-09-09T20:15:12.676+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SparkEnv: Registering MapOutputTracker
+[2025-09-09T20:15:12.696+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SparkEnv: Registering BlockManagerMaster
+[2025-09-09T20:15:12.705+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+[2025-09-09T20:15:12.705+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+[2025-09-09T20:15:12.707+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+[2025-09-09T20:15:12.717+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-397a75d5-bbe8-45df-b3d4-4241f30b34c7
+[2025-09-09T20:15:12.726+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+[2025-09-09T20:15:12.739+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO SparkEnv: Registering OutputCommitCoordinator
+[2025-09-09T20:15:12.828+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+[2025-09-09T20:15:12.887+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+[2025-09-09T20:15:12.892+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO Utils: Successfully started service 'SparkUI' on port 4041.
+[2025-09-09T20:15:12.972+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:12 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+[2025-09-09T20:15:13.012+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.3:7077 after 27 ms (0 ms spent in bootstraps)
+[2025-09-09T20:15:13.072+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20250909201513-0001
+[2025-09-09T20:15:13.079+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33433.
+[2025-09-09T20:15:13.080+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO NettyBlockTransferService: Server created on 3c699617db6f:33433
+[2025-09-09T20:15:13.082+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+[2025-09-09T20:15:13.085+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 3c699617db6f, 33433, None)
+[2025-09-09T20:15:13.088+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO BlockManagerMasterEndpoint: Registering block manager 3c699617db6f:33433 with 434.4 MiB RAM, BlockManagerId(driver, 3c699617db6f, 33433, None)
+[2025-09-09T20:15:13.089+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 3c699617db6f, 33433, None)
+[2025-09-09T20:15:13.090+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 3c699617db6f, 33433, None)
+[2025-09-09T20:15:13.277+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+[2025-09-09T20:15:13.689+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO SparkContext: Starting job: collect at /opt/***/jobs/python/wordcountjob.py:11
+[2025-09-09T20:15:13.706+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO DAGScheduler: Registering RDD 2 (reduceByKey at /opt/***/jobs/python/wordcountjob.py:9) as input to shuffle 0
+[2025-09-09T20:15:13.712+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO DAGScheduler: Got job 0 (collect at /opt/***/jobs/python/wordcountjob.py:11) with 2 output partitions
+[2025-09-09T20:15:13.713+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO DAGScheduler: Final stage: ResultStage 1 (collect at /opt/***/jobs/python/wordcountjob.py:11)
+[2025-09-09T20:15:13.713+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 0)
+[2025-09-09T20:15:13.714+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 0)
+[2025-09-09T20:15:13.716+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO DAGScheduler: Submitting ShuffleMapStage 0 (PairwiseRDD[2] at reduceByKey at /opt/***/jobs/python/wordcountjob.py:9), which has no missing parents
+[2025-09-09T20:15:13.768+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 11.1 KiB, free 434.4 MiB)
+[2025-09-09T20:15:13.798+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 7.0 KiB, free 434.4 MiB)
+[2025-09-09T20:15:13.800+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 3c699617db6f:33433 (size: 7.0 KiB, free: 434.4 MiB)
+[2025-09-09T20:15:13.800+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO SparkContext: Created broadcast 0 from broadcast at DAGScheduler.scala:1535
+[2025-09-09T20:15:13.801+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 0 (PairwiseRDD[2] at reduceByKey at /opt/***/jobs/python/wordcountjob.py:9) (first 15 tasks are for partitions Vector(0, 1))
+[2025-09-09T20:15:13.802+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:13 INFO TaskSchedulerImpl: Adding task set 0.0 with 2 tasks resource profile 0
+[2025-09-09T20:15:15.442+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:15 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20250909201513-0001/0 on worker-20250909201456-172.18.0.4-46227 (172.18.0.4:46227) with 2 core(s)
+[2025-09-09T20:15:15.443+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:15 INFO StandaloneSchedulerBackend: Granted executor ID app-20250909201513-0001/0 on hostPort 172.18.0.4:46227 with 2 core(s), 1024.0 MiB RAM
+[2025-09-09T20:15:15.472+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:15 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20250909201513-0001/0 is now RUNNING
+[2025-09-09T20:15:16.813+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:16 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.4:35344) with ID 0,  ResourceProfileId 0
+[2025-09-09T20:15:16.869+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:16 INFO BlockManagerMasterEndpoint: Registering block manager 172.18.0.4:43897 with 434.4 MiB RAM, BlockManagerId(0, 172.18.0.4, 43897, None)
+[2025-09-09T20:15:16.902+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:16 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (172.18.0.4, executor 0, partition 0, PROCESS_LOCAL, 7403 bytes)
+[2025-09-09T20:15:16.903+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:16 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (172.18.0.4, executor 0, partition 1, PROCESS_LOCAL, 7436 bytes)
+[2025-09-09T20:15:17.078+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.18.0.4:43897 (size: 7.0 KiB, free: 434.4 MiB)
+[2025-09-09T20:15:17.841+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 937 ms on 172.18.0.4 (executor 0) (1/2)
+[2025-09-09T20:15:17.841+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 944 ms on 172.18.0.4 (executor 0) (2/2)
+[2025-09-09T20:15:17.842+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool
+[2025-09-09T20:15:17.854+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 42665
+[2025-09-09T20:15:17.863+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO DAGScheduler: ShuffleMapStage 0 (reduceByKey at /opt/***/jobs/python/wordcountjob.py:9) finished in 4.138 s
+[2025-09-09T20:15:17.863+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO DAGScheduler: looking for newly runnable stages
+[2025-09-09T20:15:17.863+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO DAGScheduler: running: Set()
+[2025-09-09T20:15:17.863+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO DAGScheduler: waiting: Set(ResultStage 1)
+[2025-09-09T20:15:17.863+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO DAGScheduler: failed: Set()
+[2025-09-09T20:15:17.865+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO DAGScheduler: Submitting ResultStage 1 (PythonRDD[5] at collect at /opt/***/jobs/python/wordcountjob.py:11), which has no missing parents
+[2025-09-09T20:15:17.871+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 10.0 KiB, free 434.4 MiB)
+[2025-09-09T20:15:17.873+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 6.0 KiB, free 434.4 MiB)
+[2025-09-09T20:15:17.874+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 3c699617db6f:33433 (size: 6.0 KiB, free: 434.4 MiB)
+[2025-09-09T20:15:17.874+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1535
+[2025-09-09T20:15:17.875+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 1 (PythonRDD[5] at collect at /opt/***/jobs/python/wordcountjob.py:11) (first 15 tasks are for partitions Vector(0, 1))
+[2025-09-09T20:15:17.875+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO TaskSchedulerImpl: Adding task set 1.0 with 2 tasks resource profile 0
+[2025-09-09T20:15:17.879+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 2) (172.18.0.4, executor 0, partition 0, NODE_LOCAL, 7185 bytes)
+[2025-09-09T20:15:17.879+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 3) (172.18.0.4, executor 0, partition 1, NODE_LOCAL, 7185 bytes)
+[2025-09-09T20:15:17.895+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.18.0.4:43897 (size: 6.0 KiB, free: 434.4 MiB)
+[2025-09-09T20:15:17.954+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:17 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 172.18.0.4:35344
+[2025-09-09T20:15:18.061+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 2) in 184 ms on 172.18.0.4 (executor 0) (1/2)
+[2025-09-09T20:15:18.062+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 3) in 183 ms on 172.18.0.4 (executor 0) (2/2)
+[2025-09-09T20:15:18.063+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool
+[2025-09-09T20:15:18.064+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO DAGScheduler: ResultStage 1 (collect at /opt/***/jobs/python/wordcountjob.py:11) finished in 0.194 s
+[2025-09-09T20:15:18.065+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+[2025-09-09T20:15:18.066+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO TaskSchedulerImpl: Killing all running tasks in stage 1: Stage finished
+[2025-09-09T20:15:18.067+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO DAGScheduler: Job 0 finished: collect at /opt/***/jobs/python/wordcountjob.py:11, took 4.376970 s
+[2025-09-09T20:15:18.078+0000] {spark_submit.py:491} INFO - Python 1
+[2025-09-09T20:15:18.078+0000] {spark_submit.py:491} INFO - Airflow 1
+[2025-09-09T20:15:18.078+0000] {spark_submit.py:491} INFO - Docker 1
+[2025-09-09T20:15:18.079+0000] {spark_submit.py:491} INFO - and 1
+[2025-09-09T20:15:18.079+0000] {spark_submit.py:491} INFO - Yusuf 1
+[2025-09-09T20:15:18.079+0000] {spark_submit.py:491} INFO - Hello 5
+[2025-09-09T20:15:18.079+0000] {spark_submit.py:491} INFO - Spark 1
+[2025-09-09T20:15:18.079+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO SparkContext: SparkContext is stopping with exitCode 0.
+[2025-09-09T20:15:18.085+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO SparkUI: Stopped Spark web UI at http://3c699617db6f:4041
+[2025-09-09T20:15:18.087+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO StandaloneSchedulerBackend: Shutting down all executors
+[2025-09-09T20:15:18.088+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+[2025-09-09T20:15:18.097+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+[2025-09-09T20:15:18.107+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO MemoryStore: MemoryStore cleared
+[2025-09-09T20:15:18.110+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO BlockManager: BlockManager stopped
+[2025-09-09T20:15:18.113+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO BlockManagerMaster: BlockManagerMaster stopped
+[2025-09-09T20:15:18.113+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+[2025-09-09T20:15:18.120+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:18 INFO SparkContext: Successfully stopped SparkContext
+[2025-09-09T20:15:19.126+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:19 INFO ShutdownHookManager: Shutdown hook called
+[2025-09-09T20:15:19.127+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:19 INFO ShutdownHookManager: Deleting directory /tmp/spark-03c261e2-5a1d-4f79-8f8f-db11d738268c
+[2025-09-09T20:15:19.129+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:19 INFO ShutdownHookManager: Deleting directory /tmp/spark-03c261e2-5a1d-4f79-8f8f-db11d738268c/pyspark-21bc2347-c535-4acf-8e12-09428fcdb5c8
+[2025-09-09T20:15:19.132+0000] {spark_submit.py:491} INFO - 25/09/09 20:15:19 INFO ShutdownHookManager: Deleting directory /tmp/spark-7fcde7f3-ccd5-4cb1-8b34-3f41fe972fe2
+[2025-09-09T20:15:19.191+0000] {taskinstance.py:1398} INFO - Marking task as SUCCESS. dag_id=sparking_flow, task_id=python_job, execution_date=20250908T000000, start_date=20250909T201509, end_date=20250909T201519
+[2025-09-09T20:15:19.241+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2025-09-09T20:15:19.252+0000] {taskinstance.py:2776} INFO - 1 downstream tasks scheduled from follow-on schedule check

@@ -1,0 +1,551 @@
+[2025-09-03T10:19:25.723+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-03T10:19:25.724+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job'
+[2025-09-03T10:19:25.788+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-03T10:19:25.790+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job'
+[2025-09-03T10:19:25.897+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: sparking_flow.python_job scheduled__2025-09-02T00:00:00+00:00 [queued]>
+[2025-09-03T10:19:25.930+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: sparking_flow.python_job scheduled__2025-09-02T00:00:00+00:00 [queued]>
+[2025-09-03T10:19:25.937+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-09-03T10:19:25.970+0000] {taskinstance.py:1380} INFO - Executing <Task(SparkSubmitOperator): python_job> on 2025-09-02 00:00:00+00:00
+[2025-09-03T10:19:26.006+0000] {standard_task_runner.py:57} INFO - Started process 3848 to run task
+[2025-09-03T10:19:26.010+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'sparking_flow', 'python_job', 'scheduled__2025-09-02T00:00:00+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/spark_***.py', '--cfg-path', '/tmp/tmpv57nq88e']
+[2025-09-03T10:19:26.025+0000] {standard_task_runner.py:85} INFO - Job 15: Subtask python_job
+[2025-09-03T10:19:26.265+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-03T10:19:26.270+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job'
+[2025-09-03T10:19:26.280+0000] {task_command.py:415} INFO - Running <TaskInstance: sparking_flow.python_job scheduled__2025-09-02T00:00:00+00:00 [running]> on host f473ba80434c
+[2025-09-03T10:19:26.516+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Myself' AIRFLOW_CTX_DAG_ID='sparking_flow' AIRFLOW_CTX_TASK_ID='python_job' AIRFLOW_CTX_EXECUTION_DATE='2025-09-02T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-02T00:00:00+00:00'
+[2025-09-03T10:19:26.566+0000] {base.py:73} INFO - Using connection ID 'spark-conn' for task execution.
+[2025-09-03T10:19:26.577+0000] {spark_submit.py:340} INFO - Spark-Submit cmd: spark-submit --master spark://env-spark-master-1:7077 --name arrow-spark jobs/python/wordcountjob.py
+[2025-09-03T10:19:27.528+0000] {spark_submit.py:491} INFO - /home/***/.local/lib/python3.11/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+[2025-09-03T10:19:40.383+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO SparkContext: Running Spark version 3.4.1
+[2025-09-03T10:19:40.476+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2025-09-03T10:19:40.602+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO ResourceUtils: ==============================================================
+[2025-09-03T10:19:40.603+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO ResourceUtils: No custom resources configured for spark.driver.
+[2025-09-03T10:19:40.604+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO ResourceUtils: ==============================================================
+[2025-09-03T10:19:40.604+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO SparkContext: Submitted application: PythonWordCount
+[2025-09-03T10:19:40.630+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+[2025-09-03T10:19:40.642+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO ResourceProfile: Limiting resource is cpu
+[2025-09-03T10:19:40.644+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO ResourceProfileManager: Added ResourceProfile id: 0
+[2025-09-03T10:19:40.733+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO SecurityManager: Changing view acls to: ***
+[2025-09-03T10:19:40.734+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO SecurityManager: Changing modify acls to: ***
+[2025-09-03T10:19:40.735+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO SecurityManager: Changing view acls groups to:
+[2025-09-03T10:19:40.735+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO SecurityManager: Changing modify acls groups to:
+[2025-09-03T10:19:40.736+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ***; groups with view permissions: EMPTY; users with modify permissions: ***; groups with modify permissions: EMPTY
+[2025-09-03T10:19:41.138+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO Utils: Successfully started service 'sparkDriver' on port 38137.
+[2025-09-03T10:19:41.183+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO SparkEnv: Registering MapOutputTracker
+[2025-09-03T10:19:41.258+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO SparkEnv: Registering BlockManagerMaster
+[2025-09-03T10:19:41.324+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+[2025-09-03T10:19:41.330+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+[2025-09-03T10:19:41.341+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+[2025-09-03T10:19:41.394+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-9ce2a9ad-cd36-40bf-b561-23a9cfc022ae
+[2025-09-03T10:19:41.426+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+[2025-09-03T10:19:41.473+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO SparkEnv: Registering OutputCommitCoordinator
+[2025-09-03T10:19:41.816+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+[2025-09-03T10:19:41.925+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:41 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+[2025-09-03T10:19:42.179+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:42 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://env-spark-master-1:7077...
+[2025-09-03T10:19:42.265+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:42 INFO TransportClientFactory: Successfully created connection to env-spark-master-1/172.18.0.3:7077 after 52 ms (0 ms spent in bootstraps)
+[2025-09-03T10:19:42.344+0000] {spark_submit.py:491} INFO - 25/09/03 10:19:42 WARN StandaloneAppClient$ClientEndpoint: Failed to connect to master env-spark-master-1:7077
+[2025-09-03T10:19:42.346+0000] {spark_submit.py:491} INFO - org.apache.spark.SparkException: Exception thrown in awaitResult:
+[2025-09-03T10:19:42.347+0000] {spark_submit.py:491} INFO - at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:322)
+[2025-09-03T10:19:42.348+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+[2025-09-03T10:19:42.348+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+[2025-09-03T10:19:42.349+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+[2025-09-03T10:19:42.349+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.client.StandaloneAppClient$ClientEndpoint$$anon$1.run(StandaloneAppClient.scala:108)
+[2025-09-03T10:19:42.349+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+[2025-09-03T10:19:42.350+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+[2025-09-03T10:19:42.350+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+[2025-09-03T10:19:42.351+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+[2025-09-03T10:19:42.351+0000] {spark_submit.py:491} INFO - at java.base/java.lang.Thread.run(Thread.java:840)
+[2025-09-03T10:19:42.351+0000] {spark_submit.py:491} INFO - Caused by: java.lang.RuntimeException: java.io.InvalidClassException: org.apache.spark.rpc.netty.RpcEndpointVerifier$CheckExistence; local class incompatible: stream classdesc serialVersionUID = 7789290765573734431, local class serialVersionUID = 5378738997755484868
+[2025-09-03T10:19:42.352+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectStreamClass.initNonProxy(Unknown Source)
+[2025-09-03T10:19:42.352+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readNonProxyDesc(Unknown Source)
+[2025-09-03T10:19:42.353+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readClassDesc(Unknown Source)
+[2025-09-03T10:19:42.353+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readOrdinaryObject(Unknown Source)
+[2025-09-03T10:19:42.353+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readObject0(Unknown Source)
+[2025-09-03T10:19:42.354+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readObject(Unknown Source)
+[2025-09-03T10:19:42.354+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readObject(Unknown Source)
+[2025-09-03T10:19:42.354+0000] {spark_submit.py:491} INFO - at org.apache.spark.serializer.JavaDeserializationStream.readObject(JavaSerializer.scala:88)
+[2025-09-03T10:19:42.355+0000] {spark_submit.py:491} INFO - at org.apache.spark.serializer.JavaSerializerInstance.deserialize(JavaSerializer.scala:130)
+[2025-09-03T10:19:42.355+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$deserialize$2(NettyRpcEnv.scala:302)
+[2025-09-03T10:19:42.355+0000] {spark_submit.py:491} INFO - at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+[2025-09-03T10:19:42.356+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.deserialize(NettyRpcEnv.scala:355)
+[2025-09-03T10:19:42.356+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$deserialize$1(NettyRpcEnv.scala:301)
+[2025-09-03T10:19:42.357+0000] {spark_submit.py:491} INFO - at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+[2025-09-03T10:19:42.357+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.deserialize(NettyRpcEnv.scala:301)
+[2025-09-03T10:19:42.357+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.RequestMessage$.apply(NettyRpcEnv.scala:653)
+[2025-09-03T10:19:42.358+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcHandler.internalReceive(NettyRpcEnv.scala:704)
+[2025-09-03T10:19:42.358+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcHandler.receive(NettyRpcEnv.scala:689)
+[2025-09-03T10:19:42.358+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportRequestHandler.processRpcRequest(TransportRequestHandler.java:167)
+[2025-09-03T10:19:42.359+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportRequestHandler.handle(TransportRequestHandler.java:111)
+[2025-09-03T10:19:42.359+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:143)
+[2025-09-03T10:19:42.359+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:55)
+[2025-09-03T10:19:42.360+0000] {spark_submit.py:491} INFO - at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99)
+[2025-09-03T10:19:42.361+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:19:42.361+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.361+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:19:42.362+0000] {spark_submit.py:491} INFO - at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289)
+[2025-09-03T10:19:42.362+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+[2025-09-03T10:19:42.363+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.363+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:19:42.364+0000] {spark_submit.py:491} INFO - at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+[2025-09-03T10:19:42.364+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:19:42.365+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.365+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:19:42.365+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+[2025-09-03T10:19:42.366+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:19:42.366+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.366+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:19:42.367+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357)
+[2025-09-03T10:19:42.367+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+[2025-09-03T10:19:42.368+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.368+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868)
+[2025-09-03T10:19:42.369+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+[2025-09-03T10:19:42.369+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796)
+[2025-09-03T10:19:42.370+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732)
+[2025-09-03T10:19:42.370+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658)
+[2025-09-03T10:19:42.370+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+[2025-09-03T10:19:42.371+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
+[2025-09-03T10:19:42.371+0000] {spark_submit.py:491} INFO - at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+[2025-09-03T10:19:42.371+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+[2025-09-03T10:19:42.372+0000] {spark_submit.py:491} INFO - at java.base/java.lang.Thread.run(Unknown Source)
+[2025-09-03T10:19:42.372+0000] {spark_submit.py:491} INFO - 
+[2025-09-03T10:19:42.372+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.client.TransportResponseHandler.handle(TransportResponseHandler.java:209)
+[2025-09-03T10:19:42.373+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:142)
+[2025-09-03T10:19:42.373+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:53)
+[2025-09-03T10:19:42.374+0000] {spark_submit.py:491} INFO - at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99)
+[2025-09-03T10:19:42.374+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:19:42.374+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.375+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:19:42.375+0000] {spark_submit.py:491} INFO - at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:286)
+[2025-09-03T10:19:42.375+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+[2025-09-03T10:19:42.376+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.376+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:19:42.376+0000] {spark_submit.py:491} INFO - at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:103)
+[2025-09-03T10:19:42.377+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:19:42.377+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.378+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:19:42.378+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+[2025-09-03T10:19:42.378+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:19:42.379+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.379+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:19:42.380+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+[2025-09-03T10:19:42.381+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+[2025-09-03T10:19:42.381+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:19:42.382+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+[2025-09-03T10:19:42.382+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+[2025-09-03T10:19:42.383+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+[2025-09-03T10:19:42.383+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+[2025-09-03T10:19:42.384+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+[2025-09-03T10:19:42.384+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+[2025-09-03T10:19:42.385+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+[2025-09-03T10:19:42.385+0000] {spark_submit.py:491} INFO - at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+[2025-09-03T10:19:42.385+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+[2025-09-03T10:19:42.386+0000] {spark_submit.py:491} INFO - ... 1 more
+[2025-09-03T10:20:02.182+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:02 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://env-spark-master-1:7077...
+[2025-09-03T10:20:02.191+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:02 WARN StandaloneAppClient$ClientEndpoint: Failed to connect to master env-spark-master-1:7077
+[2025-09-03T10:20:02.192+0000] {spark_submit.py:491} INFO - org.apache.spark.SparkException: Exception thrown in awaitResult:
+[2025-09-03T10:20:02.193+0000] {spark_submit.py:491} INFO - at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:322)
+[2025-09-03T10:20:02.193+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+[2025-09-03T10:20:02.194+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+[2025-09-03T10:20:02.195+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+[2025-09-03T10:20:02.196+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.client.StandaloneAppClient$ClientEndpoint$$anon$1.run(StandaloneAppClient.scala:108)
+[2025-09-03T10:20:02.197+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+[2025-09-03T10:20:02.197+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+[2025-09-03T10:20:02.198+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+[2025-09-03T10:20:02.198+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+[2025-09-03T10:20:02.199+0000] {spark_submit.py:491} INFO - at java.base/java.lang.Thread.run(Thread.java:840)
+[2025-09-03T10:20:02.199+0000] {spark_submit.py:491} INFO - Caused by: java.lang.RuntimeException: java.io.InvalidClassException: org.apache.spark.rpc.netty.RpcEndpointVerifier$CheckExistence; local class incompatible: stream classdesc serialVersionUID = 7789290765573734431, local class serialVersionUID = 5378738997755484868
+[2025-09-03T10:20:02.200+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectStreamClass.initNonProxy(Unknown Source)
+[2025-09-03T10:20:02.200+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readNonProxyDesc(Unknown Source)
+[2025-09-03T10:20:02.201+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readClassDesc(Unknown Source)
+[2025-09-03T10:20:02.201+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readOrdinaryObject(Unknown Source)
+[2025-09-03T10:20:02.201+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readObject0(Unknown Source)
+[2025-09-03T10:20:02.202+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readObject(Unknown Source)
+[2025-09-03T10:20:02.202+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readObject(Unknown Source)
+[2025-09-03T10:20:02.202+0000] {spark_submit.py:491} INFO - at org.apache.spark.serializer.JavaDeserializationStream.readObject(JavaSerializer.scala:88)
+[2025-09-03T10:20:02.203+0000] {spark_submit.py:491} INFO - at org.apache.spark.serializer.JavaSerializerInstance.deserialize(JavaSerializer.scala:130)
+[2025-09-03T10:20:02.203+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$deserialize$2(NettyRpcEnv.scala:302)
+[2025-09-03T10:20:02.203+0000] {spark_submit.py:491} INFO - at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+[2025-09-03T10:20:02.204+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.deserialize(NettyRpcEnv.scala:355)
+[2025-09-03T10:20:02.204+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$deserialize$1(NettyRpcEnv.scala:301)
+[2025-09-03T10:20:02.205+0000] {spark_submit.py:491} INFO - at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+[2025-09-03T10:20:02.205+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.deserialize(NettyRpcEnv.scala:301)
+[2025-09-03T10:20:02.205+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.RequestMessage$.apply(NettyRpcEnv.scala:653)
+[2025-09-03T10:20:02.206+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcHandler.internalReceive(NettyRpcEnv.scala:704)
+[2025-09-03T10:20:02.206+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcHandler.receive(NettyRpcEnv.scala:689)
+[2025-09-03T10:20:02.207+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportRequestHandler.processRpcRequest(TransportRequestHandler.java:167)
+[2025-09-03T10:20:02.207+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportRequestHandler.handle(TransportRequestHandler.java:111)
+[2025-09-03T10:20:02.207+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:143)
+[2025-09-03T10:20:02.208+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:55)
+[2025-09-03T10:20:02.208+0000] {spark_submit.py:491} INFO - at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99)
+[2025-09-03T10:20:02.208+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:02.208+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.209+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:02.209+0000] {spark_submit.py:491} INFO - at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289)
+[2025-09-03T10:20:02.209+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+[2025-09-03T10:20:02.210+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.210+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:02.210+0000] {spark_submit.py:491} INFO - at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+[2025-09-03T10:20:02.211+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:02.211+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.211+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:02.212+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+[2025-09-03T10:20:02.212+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:02.213+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.213+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:02.213+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357)
+[2025-09-03T10:20:02.214+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+[2025-09-03T10:20:02.214+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.214+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868)
+[2025-09-03T10:20:02.215+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+[2025-09-03T10:20:02.215+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796)
+[2025-09-03T10:20:02.216+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732)
+[2025-09-03T10:20:02.216+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658)
+[2025-09-03T10:20:02.216+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+[2025-09-03T10:20:02.217+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
+[2025-09-03T10:20:02.217+0000] {spark_submit.py:491} INFO - at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+[2025-09-03T10:20:02.217+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+[2025-09-03T10:20:02.217+0000] {spark_submit.py:491} INFO - at java.base/java.lang.Thread.run(Unknown Source)
+[2025-09-03T10:20:02.218+0000] {spark_submit.py:491} INFO - 
+[2025-09-03T10:20:02.218+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.client.TransportResponseHandler.handle(TransportResponseHandler.java:209)
+[2025-09-03T10:20:02.218+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:142)
+[2025-09-03T10:20:02.219+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:53)
+[2025-09-03T10:20:02.219+0000] {spark_submit.py:491} INFO - at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99)
+[2025-09-03T10:20:02.219+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:02.220+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.220+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:02.220+0000] {spark_submit.py:491} INFO - at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:286)
+[2025-09-03T10:20:02.220+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+[2025-09-03T10:20:02.221+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.221+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:02.221+0000] {spark_submit.py:491} INFO - at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:103)
+[2025-09-03T10:20:02.221+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:02.222+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.222+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:02.222+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+[2025-09-03T10:20:02.223+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:02.223+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.223+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:02.223+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+[2025-09-03T10:20:02.224+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+[2025-09-03T10:20:02.224+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:02.224+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+[2025-09-03T10:20:02.224+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+[2025-09-03T10:20:02.225+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+[2025-09-03T10:20:02.225+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+[2025-09-03T10:20:02.225+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+[2025-09-03T10:20:02.225+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+[2025-09-03T10:20:02.226+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+[2025-09-03T10:20:02.226+0000] {spark_submit.py:491} INFO - at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+[2025-09-03T10:20:02.226+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+[2025-09-03T10:20:02.227+0000] {spark_submit.py:491} INFO - ... 1 more
+[2025-09-03T10:20:21.575+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:21 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://env-spark-master-1:7077...
+[2025-09-03T10:20:21.583+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:21 WARN StandaloneAppClient$ClientEndpoint: Failed to connect to master env-spark-master-1:7077
+[2025-09-03T10:20:21.584+0000] {spark_submit.py:491} INFO - org.apache.spark.SparkException: Exception thrown in awaitResult:
+[2025-09-03T10:20:21.584+0000] {spark_submit.py:491} INFO - at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:322)
+[2025-09-03T10:20:21.585+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+[2025-09-03T10:20:21.585+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+[2025-09-03T10:20:21.586+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+[2025-09-03T10:20:21.586+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.client.StandaloneAppClient$ClientEndpoint$$anon$1.run(StandaloneAppClient.scala:108)
+[2025-09-03T10:20:21.586+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+[2025-09-03T10:20:21.587+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+[2025-09-03T10:20:21.588+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+[2025-09-03T10:20:21.588+0000] {spark_submit.py:491} INFO - at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+[2025-09-03T10:20:21.589+0000] {spark_submit.py:491} INFO - at java.base/java.lang.Thread.run(Thread.java:840)
+[2025-09-03T10:20:21.589+0000] {spark_submit.py:491} INFO - Caused by: java.lang.RuntimeException: java.io.InvalidClassException: org.apache.spark.rpc.netty.RpcEndpointVerifier$CheckExistence; local class incompatible: stream classdesc serialVersionUID = 7789290765573734431, local class serialVersionUID = 5378738997755484868
+[2025-09-03T10:20:21.589+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectStreamClass.initNonProxy(Unknown Source)
+[2025-09-03T10:20:21.590+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readNonProxyDesc(Unknown Source)
+[2025-09-03T10:20:21.590+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readClassDesc(Unknown Source)
+[2025-09-03T10:20:21.590+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readOrdinaryObject(Unknown Source)
+[2025-09-03T10:20:21.591+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readObject0(Unknown Source)
+[2025-09-03T10:20:21.591+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readObject(Unknown Source)
+[2025-09-03T10:20:21.591+0000] {spark_submit.py:491} INFO - at java.base/java.io.ObjectInputStream.readObject(Unknown Source)
+[2025-09-03T10:20:21.591+0000] {spark_submit.py:491} INFO - at org.apache.spark.serializer.JavaDeserializationStream.readObject(JavaSerializer.scala:88)
+[2025-09-03T10:20:21.592+0000] {spark_submit.py:491} INFO - at org.apache.spark.serializer.JavaSerializerInstance.deserialize(JavaSerializer.scala:130)
+[2025-09-03T10:20:21.592+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$deserialize$2(NettyRpcEnv.scala:302)
+[2025-09-03T10:20:21.592+0000] {spark_submit.py:491} INFO - at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+[2025-09-03T10:20:21.593+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.deserialize(NettyRpcEnv.scala:355)
+[2025-09-03T10:20:21.593+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$deserialize$1(NettyRpcEnv.scala:301)
+[2025-09-03T10:20:21.594+0000] {spark_submit.py:491} INFO - at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+[2025-09-03T10:20:21.594+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcEnv.deserialize(NettyRpcEnv.scala:301)
+[2025-09-03T10:20:21.595+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.RequestMessage$.apply(NettyRpcEnv.scala:653)
+[2025-09-03T10:20:21.595+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcHandler.internalReceive(NettyRpcEnv.scala:704)
+[2025-09-03T10:20:21.595+0000] {spark_submit.py:491} INFO - at org.apache.spark.rpc.netty.NettyRpcHandler.receive(NettyRpcEnv.scala:689)
+[2025-09-03T10:20:21.596+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportRequestHandler.processRpcRequest(TransportRequestHandler.java:167)
+[2025-09-03T10:20:21.596+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportRequestHandler.handle(TransportRequestHandler.java:111)
+[2025-09-03T10:20:21.597+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:143)
+[2025-09-03T10:20:21.597+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:55)
+[2025-09-03T10:20:21.598+0000] {spark_submit.py:491} INFO - at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99)
+[2025-09-03T10:20:21.598+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:21.599+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.599+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:21.600+0000] {spark_submit.py:491} INFO - at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:289)
+[2025-09-03T10:20:21.600+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+[2025-09-03T10:20:21.601+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.601+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:21.602+0000] {spark_submit.py:491} INFO - at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+[2025-09-03T10:20:21.602+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:21.603+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.603+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:21.604+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+[2025-09-03T10:20:21.604+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:21.604+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.605+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:21.605+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357)
+[2025-09-03T10:20:21.605+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+[2025-09-03T10:20:21.605+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.606+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868)
+[2025-09-03T10:20:21.606+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+[2025-09-03T10:20:21.606+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796)
+[2025-09-03T10:20:21.606+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732)
+[2025-09-03T10:20:21.607+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658)
+[2025-09-03T10:20:21.607+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+[2025-09-03T10:20:21.607+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998)
+[2025-09-03T10:20:21.608+0000] {spark_submit.py:491} INFO - at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+[2025-09-03T10:20:21.608+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+[2025-09-03T10:20:21.609+0000] {spark_submit.py:491} INFO - at java.base/java.lang.Thread.run(Unknown Source)
+[2025-09-03T10:20:21.609+0000] {spark_submit.py:491} INFO - 
+[2025-09-03T10:20:21.609+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.client.TransportResponseHandler.handle(TransportResponseHandler.java:209)
+[2025-09-03T10:20:21.610+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:142)
+[2025-09-03T10:20:21.610+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:53)
+[2025-09-03T10:20:21.610+0000] {spark_submit.py:491} INFO - at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99)
+[2025-09-03T10:20:21.611+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:21.611+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.611+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:21.612+0000] {spark_submit.py:491} INFO - at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:286)
+[2025-09-03T10:20:21.612+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+[2025-09-03T10:20:21.612+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.613+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:21.613+0000] {spark_submit.py:491} INFO - at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:103)
+[2025-09-03T10:20:21.613+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:21.613+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.614+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:21.614+0000] {spark_submit.py:491} INFO - at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:102)
+[2025-09-03T10:20:21.614+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+[2025-09-03T10:20:21.615+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.615+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+[2025-09-03T10:20:21.616+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+[2025-09-03T10:20:21.616+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+[2025-09-03T10:20:21.617+0000] {spark_submit.py:491} INFO - at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+[2025-09-03T10:20:21.617+0000] {spark_submit.py:491} INFO - at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+[2025-09-03T10:20:21.618+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+[2025-09-03T10:20:21.618+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+[2025-09-03T10:20:21.618+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+[2025-09-03T10:20:21.619+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+[2025-09-03T10:20:21.619+0000] {spark_submit.py:491} INFO - at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+[2025-09-03T10:20:21.619+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+[2025-09-03T10:20:21.620+0000] {spark_submit.py:491} INFO - at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+[2025-09-03T10:20:21.620+0000] {spark_submit.py:491} INFO - at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+[2025-09-03T10:20:21.621+0000] {spark_submit.py:491} INFO - ... 1 more
+[2025-09-03T10:20:41.008+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 ERROR StandaloneSchedulerBackend: Application has been killed. Reason: All masters are unresponsive! Giving up.
+[2025-09-03T10:20:41.009+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 WARN StandaloneSchedulerBackend: Application ID is not initialized yet.
+[2025-09-03T10:20:41.012+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 41663.
+[2025-09-03T10:20:41.013+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO NettyBlockTransferService: Server created on f473ba80434c:41663
+[2025-09-03T10:20:41.014+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+[2025-09-03T10:20:41.017+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, f473ba80434c, 41663, None)
+[2025-09-03T10:20:41.023+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO BlockManagerMasterEndpoint: Registering block manager f473ba80434c:41663 with 434.4 MiB RAM, BlockManagerId(driver, f473ba80434c, 41663, None)
+[2025-09-03T10:20:41.023+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, f473ba80434c, 41663, None)
+[2025-09-03T10:20:41.024+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, f473ba80434c, 41663, None)
+[2025-09-03T10:20:41.123+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+[2025-09-03T10:20:41.224+0000] {spark_submit.py:491} INFO - Traceback (most recent call last):
+[2025-09-03T10:20:41.225+0000] {spark_submit.py:491} INFO - File "/opt/***/jobs/python/wordcountjob.py", line 8, in <module>
+[2025-09-03T10:20:41.226+0000] {spark_submit.py:491} INFO - words = spark.sparkContext.parallelize(text.split(""))
+[2025-09-03T10:20:41.226+0000] {spark_submit.py:491} INFO - ^^^^^^^^^^^^^^
+[2025-09-03T10:20:41.227+0000] {spark_submit.py:491} INFO - ValueError: empty separator
+[2025-09-03T10:20:41.257+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO SparkContext: SparkContext is stopping with exitCode 0.
+[2025-09-03T10:20:41.257+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO SparkContext: Invoking stop() from shutdown hook
+[2025-09-03T10:20:41.257+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO SparkContext: SparkContext is stopping with exitCode 0.
+[2025-09-03T10:20:41.258+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO SparkContext: SparkContext already stopped.
+[2025-09-03T10:20:41.258+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO DiskBlockManager: Shutdown hook called
+[2025-09-03T10:20:41.265+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO SparkUI: Stopped Spark web UI at http://f473ba80434c:4040
+[2025-09-03T10:20:41.266+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO ShutdownHookManager: Shutdown hook called
+[2025-09-03T10:20:41.266+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO ShutdownHookManager: Deleting directory /tmp/spark-b310471d-1b14-47b4-b96c-3f0b83438400
+[2025-09-03T10:20:41.267+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO StandaloneSchedulerBackend: Shutting down all executors
+[2025-09-03T10:20:41.270+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+[2025-09-03T10:20:41.271+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO ShutdownHookManager: Deleting directory /tmp/spark-b310471d-1b14-47b4-b96c-3f0b83438400/userFiles-23da8f08-10af-48e6-ac1b-a0fc6c00ec63
+[2025-09-03T10:20:41.273+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 WARN StandaloneAppClient$ClientEndpoint: Drop UnregisterApplication(null) because has not yet connected to master
+[2025-09-03T10:20:41.277+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+[2025-09-03T10:20:41.278+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO ShutdownHookManager: Deleting directory /tmp/spark-43b0d4fc-a8fc-4b18-9762-20890df0db29
+[2025-09-03T10:20:41.283+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO MemoryStore: MemoryStore cleared
+[2025-09-03T10:20:41.284+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO BlockManager: BlockManager stopped
+[2025-09-03T10:20:41.285+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO ShutdownHookManager: Deleting directory /tmp/spark-b310471d-1b14-47b4-b96c-3f0b83438400/pyspark-c8018191-bca8-40f8-b41c-4411adc74aca
+[2025-09-03T10:20:41.288+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO BlockManagerMaster: BlockManagerMaster stopped
+[2025-09-03T10:20:41.291+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+[2025-09-03T10:20:41.307+0000] {spark_submit.py:491} INFO - 25/09/03 10:20:41 INFO SparkContext: Successfully stopped SparkContext
+[2025-09-03T10:20:41.345+0000] {taskinstance.py:1935} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/providers/apache/spark/operators/spark_submit.py", line 156, in execute
+    self._hook.submit(self._application)
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/providers/apache/spark/hooks/spark_submit.py", line 422, in submit
+    raise AirflowException(
+airflow.exceptions.AirflowException: Cannot execute: spark-submit --master spark://env-spark-master-1:7077 --name arrow-spark jobs/python/wordcountjob.py. Error code is: 1.
+[2025-09-03T10:20:41.347+0000] {taskinstance.py:1398} INFO - Marking task as FAILED. dag_id=sparking_flow, task_id=python_job, execution_date=20250902T000000, start_date=20250903T101925, end_date=20250903T102041
+[2025-09-03T10:20:41.354+0000] {standard_task_runner.py:104} ERROR - Failed to execute job 15 for task python_job (Cannot execute: spark-submit --master spark://env-spark-master-1:7077 --name arrow-spark jobs/python/wordcountjob.py. Error code is: 1.; 3848)
+[2025-09-03T10:20:41.366+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 1
+[2025-09-03T10:20:41.379+0000] {taskinstance.py:2776} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-03T12:07:24.020+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-03T12:07:24.021+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job'
+[2025-09-03T12:07:24.039+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-03T12:07:24.040+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job'
+[2025-09-03T12:07:24.057+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: sparking_flow.python_job scheduled__2025-09-02T00:00:00+00:00 [queued]>
+[2025-09-03T12:07:24.061+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: sparking_flow.python_job scheduled__2025-09-02T00:00:00+00:00 [queued]>
+[2025-09-03T12:07:24.061+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-09-03T12:07:24.067+0000] {taskinstance.py:1380} INFO - Executing <Task(SparkSubmitOperator): python_job> on 2025-09-02 00:00:00+00:00
+[2025-09-03T12:07:24.072+0000] {standard_task_runner.py:57} INFO - Started process 193 to run task
+[2025-09-03T12:07:24.075+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'sparking_flow', 'python_job', 'scheduled__2025-09-02T00:00:00+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/spark_***.py', '--cfg-path', '/tmp/tmpmwjaz1kb']
+[2025-09-03T12:07:24.078+0000] {standard_task_runner.py:85} INFO - Job 5: Subtask python_job
+[2025-09-03T12:07:24.113+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-03T12:07:24.114+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job'
+[2025-09-03T12:07:24.115+0000] {task_command.py:415} INFO - Running <TaskInstance: sparking_flow.python_job scheduled__2025-09-02T00:00:00+00:00 [running]> on host c1ded8ec6bf5
+[2025-09-03T12:07:24.163+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Myself' AIRFLOW_CTX_DAG_ID='sparking_flow' AIRFLOW_CTX_TASK_ID='python_job' AIRFLOW_CTX_EXECUTION_DATE='2025-09-02T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-02T00:00:00+00:00'
+[2025-09-03T12:07:24.170+0000] {spark_submit.py:218} INFO - Could not load connection string spark-conn, defaulting to yarn
+[2025-09-03T12:07:24.171+0000] {spark_submit.py:340} INFO - Spark-Submit cmd: spark-submit --master yarn --name arrow-spark C:/Users/mlkou/Desktop/Apachespark/env/jobs/python/wordcountjob.py
+[2025-09-03T12:07:24.224+0000] {spark_submit.py:491} INFO - /home/***/.local/lib/python3.11/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+[2025-09-03T12:07:25.007+0000] {spark_submit.py:491} INFO - Exception in thread "main" org.apache.spark.SparkException: When running with master 'yarn' either HADOOP_CONF_DIR or YARN_CONF_DIR must be set in the environment.
+[2025-09-03T12:07:25.007+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmitArguments.error(SparkSubmitArguments.scala:650)
+[2025-09-03T12:07:25.007+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmitArguments.validateSubmitArguments(SparkSubmitArguments.scala:281)
+[2025-09-03T12:07:25.008+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmitArguments.validateArguments(SparkSubmitArguments.scala:237)
+[2025-09-03T12:07:25.008+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmitArguments.<init>(SparkSubmitArguments.scala:122)
+[2025-09-03T12:07:25.008+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmit$$anon$2$$anon$3.<init>(SparkSubmit.scala:1094)
+[2025-09-03T12:07:25.008+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmit$$anon$2.parseArguments(SparkSubmit.scala:1094)
+[2025-09-03T12:07:25.009+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:86)
+[2025-09-03T12:07:25.009+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1111)
+[2025-09-03T12:07:25.009+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1120)
+[2025-09-03T12:07:25.009+0000] {spark_submit.py:491} INFO - at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+[2025-09-03T12:07:25.033+0000] {taskinstance.py:1935} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/providers/apache/spark/operators/spark_submit.py", line 156, in execute
+    self._hook.submit(self._application)
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/providers/apache/spark/hooks/spark_submit.py", line 422, in submit
+    raise AirflowException(
+airflow.exceptions.AirflowException: Cannot execute: spark-submit --master yarn --name arrow-spark C:/Users/mlkou/Desktop/Apachespark/env/jobs/python/wordcountjob.py. Error code is: 1.
+[2025-09-03T12:07:25.035+0000] {taskinstance.py:1398} INFO - Marking task as FAILED. dag_id=sparking_flow, task_id=python_job, execution_date=20250902T000000, start_date=20250903T120724, end_date=20250903T120725
+[2025-09-03T12:07:25.043+0000] {standard_task_runner.py:104} ERROR - Failed to execute job 5 for task python_job (Cannot execute: spark-submit --master yarn --name arrow-spark C:/Users/mlkou/Desktop/Apachespark/env/jobs/python/wordcountjob.py. Error code is: 1.; 193)
+[2025-09-03T12:07:25.049+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 1
+[2025-09-03T12:07:25.066+0000] {taskinstance.py:2776} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-03T12:43:35.656+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-03T12:43:35.657+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job'
+[2025-09-03T12:43:35.675+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-03T12:43:35.675+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job'
+[2025-09-03T12:43:35.692+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: sparking_flow.python_job scheduled__2025-09-02T00:00:00+00:00 [queued]>
+[2025-09-03T12:43:35.696+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: sparking_flow.python_job scheduled__2025-09-02T00:00:00+00:00 [queued]>
+[2025-09-03T12:43:35.697+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-09-03T12:43:35.705+0000] {taskinstance.py:1380} INFO - Executing <Task(SparkSubmitOperator): python_job> on 2025-09-02 00:00:00+00:00
+[2025-09-03T12:43:35.710+0000] {standard_task_runner.py:57} INFO - Started process 584 to run task
+[2025-09-03T12:43:35.713+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'sparking_flow', 'python_job', 'scheduled__2025-09-02T00:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/spark_***.py', '--cfg-path', '/tmp/tmpb8p2jh_n']
+[2025-09-03T12:43:35.715+0000] {standard_task_runner.py:85} INFO - Job 4: Subtask python_job
+[2025-09-03T12:43:35.750+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509
+[2025-09-03T12:43:35.750+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-02T00:00:00+00:00/task_id=python_job'
+[2025-09-03T12:43:35.751+0000] {task_command.py:415} INFO - Running <TaskInstance: sparking_flow.python_job scheduled__2025-09-02T00:00:00+00:00 [running]> on host 3c699617db6f
+[2025-09-03T12:43:35.801+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Myself' AIRFLOW_CTX_DAG_ID='sparking_flow' AIRFLOW_CTX_TASK_ID='python_job' AIRFLOW_CTX_EXECUTION_DATE='2025-09-02T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-02T00:00:00+00:00'
+[2025-09-03T12:43:35.808+0000] {base.py:73} INFO - Using connection ID 'spark-conn' for task execution.
+[2025-09-03T12:43:35.809+0000] {spark_submit.py:340} INFO - Spark-Submit cmd: spark-submit --master spark://spark-master:7077 --name arrow-spark /opt/***/jobs/python/wordcountjob.py
+[2025-09-03T12:43:35.867+0000] {spark_submit.py:491} INFO - /home/***/.local/lib/python3.11/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+[2025-09-03T12:43:37.509+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SparkContext: Running Spark version 3.4.1
+[2025-09-03T12:43:37.540+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2025-09-03T12:43:37.585+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO ResourceUtils: ==============================================================
+[2025-09-03T12:43:37.586+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO ResourceUtils: No custom resources configured for spark.driver.
+[2025-09-03T12:43:37.586+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO ResourceUtils: ==============================================================
+[2025-09-03T12:43:37.586+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SparkContext: Submitted application: PythonWordCount
+[2025-09-03T12:43:37.596+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+[2025-09-03T12:43:37.600+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO ResourceProfile: Limiting resource is cpu
+[2025-09-03T12:43:37.600+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO ResourceProfileManager: Added ResourceProfile id: 0
+[2025-09-03T12:43:37.630+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SecurityManager: Changing view acls to: ***
+[2025-09-03T12:43:37.631+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SecurityManager: Changing modify acls to: ***
+[2025-09-03T12:43:37.631+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SecurityManager: Changing view acls groups to:
+[2025-09-03T12:43:37.631+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SecurityManager: Changing modify acls groups to:
+[2025-09-03T12:43:37.631+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ***; groups with view permissions: EMPTY; users with modify permissions: ***; groups with modify permissions: EMPTY
+[2025-09-03T12:43:37.765+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO Utils: Successfully started service 'sparkDriver' on port 42235.
+[2025-09-03T12:43:37.782+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SparkEnv: Registering MapOutputTracker
+[2025-09-03T12:43:37.804+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SparkEnv: Registering BlockManagerMaster
+[2025-09-03T12:43:37.815+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+[2025-09-03T12:43:37.815+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+[2025-09-03T12:43:37.817+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+[2025-09-03T12:43:37.829+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-1c581250-8929-4b17-99bd-ffb5db2f10c8
+[2025-09-03T12:43:37.839+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+[2025-09-03T12:43:37.852+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO SparkEnv: Registering OutputCommitCoordinator
+[2025-09-03T12:43:37.923+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+[2025-09-03T12:43:37.950+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+[2025-09-03T12:43:37.954+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:37 INFO Utils: Successfully started service 'SparkUI' on port 4041.
+[2025-09-03T12:43:38.026+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+[2025-09-03T12:43:38.056+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.3:7077 after 16 ms (0 ms spent in bootstraps)
+[2025-09-03T12:43:38.117+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20250903124338-0002
+[2025-09-03T12:43:38.117+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20250903124338-0002/0 on worker-20250903123827-172.18.0.4-36637 (172.18.0.4:36637) with 2 core(s)
+[2025-09-03T12:43:38.117+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO StandaloneSchedulerBackend: Granted executor ID app-20250903124338-0002/0 on hostPort 172.18.0.4:36637 with 2 core(s), 1024.0 MiB RAM
+[2025-09-03T12:43:38.123+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34225.
+[2025-09-03T12:43:38.123+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO NettyBlockTransferService: Server created on 3c699617db6f:34225
+[2025-09-03T12:43:38.125+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+[2025-09-03T12:43:38.129+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 3c699617db6f, 34225, None)
+[2025-09-03T12:43:38.135+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO BlockManagerMasterEndpoint: Registering block manager 3c699617db6f:34225 with 434.4 MiB RAM, BlockManagerId(driver, 3c699617db6f, 34225, None)
+[2025-09-03T12:43:38.138+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 3c699617db6f, 34225, None)
+[2025-09-03T12:43:38.142+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20250903124338-0002/0 is now RUNNING
+[2025-09-03T12:43:38.146+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 3c699617db6f, 34225, None)
+[2025-09-03T12:43:38.247+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+[2025-09-03T12:43:38.578+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO SparkContext: Starting job: collect at /opt/***/jobs/python/wordcountjob.py:11
+[2025-09-03T12:43:38.591+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO DAGScheduler: Registering RDD 2 (reduceByKey at /opt/***/jobs/python/wordcountjob.py:9) as input to shuffle 0
+[2025-09-03T12:43:38.599+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO DAGScheduler: Got job 0 (collect at /opt/***/jobs/python/wordcountjob.py:11) with 2 output partitions
+[2025-09-03T12:43:38.599+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO DAGScheduler: Final stage: ResultStage 1 (collect at /opt/***/jobs/python/wordcountjob.py:11)
+[2025-09-03T12:43:38.600+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 0)
+[2025-09-03T12:43:38.601+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 0)
+[2025-09-03T12:43:38.603+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO DAGScheduler: Submitting ShuffleMapStage 0 (PairwiseRDD[2] at reduceByKey at /opt/***/jobs/python/wordcountjob.py:9), which has no missing parents
+[2025-09-03T12:43:38.655+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 11.1 KiB, free 434.4 MiB)
+[2025-09-03T12:43:38.686+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 7.0 KiB, free 434.4 MiB)
+[2025-09-03T12:43:38.689+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 3c699617db6f:34225 (size: 7.0 KiB, free: 434.4 MiB)
+[2025-09-03T12:43:38.695+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO SparkContext: Created broadcast 0 from broadcast at DAGScheduler.scala:1535
+[2025-09-03T12:43:38.704+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 0 (PairwiseRDD[2] at reduceByKey at /opt/***/jobs/python/wordcountjob.py:9) (first 15 tasks are for partitions Vector(0, 1))
+[2025-09-03T12:43:38.705+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:38 INFO TaskSchedulerImpl: Adding task set 0.0 with 2 tasks resource profile 0
+[2025-09-03T12:43:39.506+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:39 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.4:40040) with ID 0,  ResourceProfileId 0
+[2025-09-03T12:43:39.544+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:39 INFO BlockManagerMasterEndpoint: Registering block manager 172.18.0.4:33971 with 434.4 MiB RAM, BlockManagerId(0, 172.18.0.4, 33971, None)
+[2025-09-03T12:43:39.513+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:39 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (172.18.0.4, executor 0, partition 0, PROCESS_LOCAL, 7403 bytes)
+[2025-09-03T12:43:39.517+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:39 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (172.18.0.4, executor 0, partition 1, PROCESS_LOCAL, 7436 bytes)
+[2025-09-03T12:43:39.656+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:39 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.18.0.4:33971 (size: 7.0 KiB, free: 434.4 MiB)
+[2025-09-03T12:43:40.595+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 1088 ms on 172.18.0.4 (executor 0) (1/2)
+[2025-09-03T12:43:40.596+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 1079 ms on 172.18.0.4 (executor 0) (2/2)
+[2025-09-03T12:43:40.596+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool
+[2025-09-03T12:43:40.600+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 34231
+[2025-09-03T12:43:40.607+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: ShuffleMapStage 0 (reduceByKey at /opt/***/jobs/python/wordcountjob.py:9) finished in 1.996 s
+[2025-09-03T12:43:40.608+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: looking for newly runnable stages
+[2025-09-03T12:43:40.608+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: running: Set()
+[2025-09-03T12:43:40.609+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: waiting: Set(ResultStage 1)
+[2025-09-03T12:43:40.609+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: failed: Set()
+[2025-09-03T12:43:40.611+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: Submitting ResultStage 1 (PythonRDD[5] at collect at /opt/***/jobs/python/wordcountjob.py:11), which has no missing parents
+[2025-09-03T12:43:40.616+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 10.0 KiB, free 434.4 MiB)
+[2025-09-03T12:43:40.617+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 6.0 KiB, free 434.4 MiB)
+[2025-09-03T12:43:40.618+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 3c699617db6f:34225 (size: 6.0 KiB, free: 434.4 MiB)
+[2025-09-03T12:43:40.619+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1535
+[2025-09-03T12:43:40.620+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 1 (PythonRDD[5] at collect at /opt/***/jobs/python/wordcountjob.py:11) (first 15 tasks are for partitions Vector(0, 1))
+[2025-09-03T12:43:40.621+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSchedulerImpl: Adding task set 1.0 with 2 tasks resource profile 0
+[2025-09-03T12:43:40.624+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 2) (172.18.0.4, executor 0, partition 0, NODE_LOCAL, 7185 bytes)
+[2025-09-03T12:43:40.625+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 3) (172.18.0.4, executor 0, partition 1, NODE_LOCAL, 7185 bytes)
+[2025-09-03T12:43:40.641+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.18.0.4:33971 (size: 6.0 KiB, free: 434.4 MiB)
+[2025-09-03T12:43:40.704+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 172.18.0.4:40040
+[2025-09-03T12:43:40.823+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 3) in 198 ms on 172.18.0.4 (executor 0) (1/2)
+[2025-09-03T12:43:40.823+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 2) in 200 ms on 172.18.0.4 (executor 0) (2/2)
+[2025-09-03T12:43:40.824+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool
+[2025-09-03T12:43:40.826+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: ResultStage 1 (collect at /opt/***/jobs/python/wordcountjob.py:11) finished in 0.210 s
+[2025-09-03T12:43:40.827+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+[2025-09-03T12:43:40.827+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO TaskSchedulerImpl: Killing all running tasks in stage 1: Stage finished
+[2025-09-03T12:43:40.829+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO DAGScheduler: Job 0 finished: collect at /opt/***/jobs/python/wordcountjob.py:11, took 2.321291 s
+[2025-09-03T12:43:40.840+0000] {spark_submit.py:491} INFO - Python 1
+[2025-09-03T12:43:40.840+0000] {spark_submit.py:491} INFO - Airflow 1
+[2025-09-03T12:43:40.840+0000] {spark_submit.py:491} INFO - Docker 1
+[2025-09-03T12:43:40.841+0000] {spark_submit.py:491} INFO - and 1
+[2025-09-03T12:43:40.841+0000] {spark_submit.py:491} INFO - Yusuf 1
+[2025-09-03T12:43:40.841+0000] {spark_submit.py:491} INFO - Hello 5
+[2025-09-03T12:43:40.841+0000] {spark_submit.py:491} INFO - Spark 1
+[2025-09-03T12:43:40.841+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO SparkContext: SparkContext is stopping with exitCode 0.
+[2025-09-03T12:43:40.846+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO SparkUI: Stopped Spark web UI at http://3c699617db6f:4041
+[2025-09-03T12:43:40.849+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO StandaloneSchedulerBackend: Shutting down all executors
+[2025-09-03T12:43:40.849+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+[2025-09-03T12:43:40.861+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+[2025-09-03T12:43:40.883+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO MemoryStore: MemoryStore cleared
+[2025-09-03T12:43:40.884+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO BlockManager: BlockManager stopped
+[2025-09-03T12:43:40.888+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO BlockManagerMaster: BlockManagerMaster stopped
+[2025-09-03T12:43:40.890+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+[2025-09-03T12:43:40.900+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:40 INFO SparkContext: Successfully stopped SparkContext
+[2025-09-03T12:43:41.876+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:41 INFO ShutdownHookManager: Shutdown hook called
+[2025-09-03T12:43:41.877+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:41 INFO ShutdownHookManager: Deleting directory /tmp/spark-de2fd5c7-032d-40f5-8a07-d84180321aff
+[2025-09-03T12:43:41.881+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:41 INFO ShutdownHookManager: Deleting directory /tmp/spark-80868b6e-e225-437f-83e5-bda6d6e6b074
+[2025-09-03T12:43:41.884+0000] {spark_submit.py:491} INFO - 25/09/03 12:43:41 INFO ShutdownHookManager: Deleting directory /tmp/spark-de2fd5c7-032d-40f5-8a07-d84180321aff/pyspark-a17626b8-a1ac-4d41-88ac-474040f73be4
+[2025-09-03T12:43:41.981+0000] {taskinstance.py:1398} INFO - Marking task as SUCCESS. dag_id=sparking_flow, task_id=python_job, execution_date=20250902T000000, start_date=20250903T124335, end_date=20250903T124341
+[2025-09-03T12:43:42.018+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2025-09-03T12:43:42.033+0000] {taskinstance.py:2776} INFO - 1 downstream tasks scheduled from follow-on schedule check

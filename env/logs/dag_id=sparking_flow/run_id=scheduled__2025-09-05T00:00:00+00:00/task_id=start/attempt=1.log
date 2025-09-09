@@ -1,0 +1,20 @@
+[2025-09-06T00:00:01.340+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-05T00:00:00+00:00/task_id=start permission to 509
+[2025-09-06T00:00:01.341+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-05T00:00:00+00:00/task_id=start permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-05T00:00:00+00:00/task_id=start'
+[2025-09-06T00:00:01.369+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-05T00:00:00+00:00/task_id=start permission to 509
+[2025-09-06T00:00:01.370+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-05T00:00:00+00:00/task_id=start permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-05T00:00:00+00:00/task_id=start'
+[2025-09-06T00:00:01.400+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: sparking_flow.start scheduled__2025-09-05T00:00:00+00:00 [queued]>
+[2025-09-06T00:00:01.404+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: sparking_flow.start scheduled__2025-09-05T00:00:00+00:00 [queued]>
+[2025-09-06T00:00:01.405+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-09-06T00:00:01.413+0000] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): start> on 2025-09-05 00:00:00+00:00
+[2025-09-06T00:00:01.418+0000] {standard_task_runner.py:57} INFO - Started process 11495 to run task
+[2025-09-06T00:00:01.421+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'sparking_flow', 'start', 'scheduled__2025-09-05T00:00:00+00:00', '--job-id', '19', '--raw', '--subdir', 'DAGS_FOLDER/spark_***.py', '--cfg-path', '/tmp/tmp2qb312o_']
+[2025-09-06T00:00:01.427+0000] {standard_task_runner.py:85} INFO - Job 19: Subtask start
+[2025-09-06T00:00:01.466+0000] {logging_mixin.py:151} INFO - Changing /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-05T00:00:00+00:00/task_id=start permission to 509
+[2025-09-06T00:00:01.467+0000] {logging_mixin.py:151} INFO - Failed to change /opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-05T00:00:00+00:00/task_id=start permission to 509: [Errno 1] Operation not permitted: '/opt/***/logs/dag_id=sparking_flow/run_id=scheduled__2025-09-05T00:00:00+00:00/task_id=start'
+[2025-09-06T00:00:01.468+0000] {task_command.py:415} INFO - Running <TaskInstance: sparking_flow.start scheduled__2025-09-05T00:00:00+00:00 [running]> on host 3c699617db6f
+[2025-09-06T00:00:01.526+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Myself' AIRFLOW_CTX_DAG_ID='sparking_flow' AIRFLOW_CTX_TASK_ID='start' AIRFLOW_CTX_EXECUTION_DATE='2025-09-05T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-05T00:00:00+00:00'
+[2025-09-06T00:00:01.528+0000] {logging_mixin.py:151} INFO - jobs started
+[2025-09-06T00:00:01.528+0000] {python.py:194} INFO - Done. Returned value was: None
+[2025-09-06T00:00:01.535+0000] {taskinstance.py:1398} INFO - Marking task as SUCCESS. dag_id=sparking_flow, task_id=start, execution_date=20250905T000000, start_date=20250906T000001, end_date=20250906T000001
+[2025-09-06T00:00:01.554+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2025-09-06T00:00:01.572+0000] {taskinstance.py:2776} INFO - 2 downstream tasks scheduled from follow-on schedule check
